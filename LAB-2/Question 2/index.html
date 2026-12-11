@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account</title>
+    
+    <!-- External stylesheet connection -->
+    <link rel="stylesheet" href="styles.css" />
+    
+    <!-- Google Fonts Connection for Poppins -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Hidden iframe to allow native form submission without page reload -->
+    <iframe name="hidden-iframe" style="display:none;"></iframe>
+
+    <!-- Div tag container to display the form centered on the page -->
+    <div class="page-center-wrapper">
+        
+        <div class="registration-card">
+            <h2>Create Account</h2>
+            
+            <form action="about:blank" target="hidden-iframe">
+                
+                <!-- Row 1: Name Fields -->
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="first-name">First name *</label>
+                        <input type="text" id="first-name" placeholder="enter your first name" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="last-name">Last name</label>
+                        <input type="text" id="last-name" placeholder="enter your last name">
+                    </div>
+                </div>
+
+                <!-- Row 2: Email -->
+                <div class="input-group full-width">
+                    <label for="email">Email*</label>
+                    <input type="email" id="email" placeholder="enter your email" required>
+                </div>
+
+                <!-- Row 3: Password Blocks -->
+                <div class="form-row">
+                    <div class="input-group">
+                        <label for="password">Password *</label>
+                        <input type="password" id="password" placeholder="enter your password" required>
+                    </div>
+                    <div class="input-group">
+                        <label for="confirm-password">Confirm Password *</label>
+                        <input type="password" id="confirm-password" placeholder="enter your password again" required>
+                    </div>
+                </div>
+
+                <!-- Row 4: Choice Selections -->
+                <div class="form-row choices-row">
+                    <!-- Gender Block -->
+                    <div class="choice-group">
+                        <span class="group-title">Gender:</span>
+                        <div class="options-container">
+                            <label><input type="radio" name="gender" value="male" required> Male</label>
+                            <label><input type="radio" name="gender" value="female"> Female</label>
+                        </div>
+                    </div>
+                    <!-- Hobbies Block -->
+                    <div class="choice-group">
+                        <span class="group-title">Hobbies</span>
+                        <div class="options-container">
+                            <label><input type="checkbox" name="hobbies" value="music"> Music</label>
+                            <label><input type="checkbox" name="hobbies" value="sports"> Sports</label>
+                            <label><input type="checkbox" name="hobbies" value="travel"> Travel</label>
+                            <label><input type="checkbox" name="hobbies" value="movies"> Movies</label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 5: Income & Source Metric Configurations -->
+                <div class="form-row metric-row">
+                    <div class="input-group">
+                        <label for="source-income">Source of Income</label>
+                        <select id="source-income">
+                            <option value="employed">Employed</option>
+                            <option value="unemployed">Unemployed</option>
+                            <option value="student">Student</option>
+                        </select>
+                    </div>
+                    <div class="input-group slider-group">
+                        <label for="income-range">Income</label>
+                        <div class="slider-wrapper">
+                            <input type="range" id="income-range" min="0" max="100" value="20" oninput="this.nextElementSibling.innerText = this.value + 'K'">
+                            <span class="badge">20K</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 6: Profile & Age Meta Values -->
+                <div class="form-row file-age-row">
+                    <div class="input-group">
+                        <label for="profile-picture">Upload Profile Picture</label>
+                        <input type="file" id="profile-picture">
+                    </div>
+                    <div class="input-group">
+                        <label for="age-box">Age</label>
+                        <input type="number" id="age-box" value="18" min="1">
+                    </div>
+                </div>
+
+                <!-- Row 7: Textarea Bio -->
+                <div class="input-group full-width">
+                    <label for="bio-text">Bio</label>
+                    <textarea id="bio-text" rows="3"></textarea>
+                </div>
+
+                <!-- Hidden native state selector tracker -->
+                <input type="checkbox" id="form-toggle" class="hidden-trigger">
+
+                <!-- Action Button Block -->
+                <div class="action-bar">
+                    <label for="form-toggle" class="submit-btn-wrapper">
+                        <button type="submit" class="create-btn">
+                            <span class="default-text">Create</span>
+                            <span class="success-text">Account Successful!</span>
+                        </button>
+                    </label>
+                </div>
+
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

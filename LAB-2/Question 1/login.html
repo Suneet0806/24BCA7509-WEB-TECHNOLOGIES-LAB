@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Form</title>
+    
+    <!-- Link to your external stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+    
+    <!-- FIXED: Active CDN link for Google Fonts (Poppins) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    
+    <!-- FIXED: Active CDN link for Font Awesome 4.7.0 Icons -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- Hidden iframe to drop standard submit browser-refresh natively -->
+    <iframe name="hidden-iframe" style="display:none;"></iframe>
+
+    <!-- Parent div block to handle absolute central positioning -->
+    <div class="page-center-wrapper">
+        
+        <!-- Background geometric decorative shapes inspired by the presentation slide -->
+        <div class="bg-shape shape-1"></div>
+        <div class="bg-shape shape-2"></div>
+        <div class="bg-shape shape-3"></div>
+
+        <div class="login-card">
+            <h2>Login</h2>
+            
+            <form action="about:blank" target="hidden-iframe">
+                <!-- Username segment -->
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <div class="input-wrapper">
+                        <i class="fa fa-user"></i>
+                        <input type="text" id="username" placeholder="Type your username" required>
+                    </div>
+                </div>
+
+                <!-- Password segment -->
+                <div class="input-group">
+                    <label for="password">Password</label>
+                    <div class="input-wrapper">
+                        <i class="fa fa-lock"></i>
+                        <input type="password" id="password" placeholder="Type your password" required>
+                    </div>
+                </div>
+
+                <div class="forgot-pass">
+                    <a href="#">Forgot password?</a>
+                </div>
+
+                <!-- Structural target hook to update states layout cleanly -->
+                <input type="checkbox" id="login-toggle" class="hidden-trigger">
+
+                <label for="login-toggle" class="login-btn-wrapper">
+                    <button type="submit" class="login-btn">
+                        <span class="default-text">Login</span>
+                        <span class="success-text">Login Successful!</span>
+                    </button>
+                </label>
+            </form>
+
+            <p class="sub-text">Or Sign Up Using</p>
+            
+            <div class="social-icons">
+                <a href="https://facebook.com" class="facebook">
+                    <img src="facebook.png" alt="Facebook">
+                </a>
+                <a href="https://x.com" class="twitter">
+                    <img src="twitter.png" alt="Twitter">
+                </a>
+                <a href="https://google.com" class="google">
+                    <img src="google.png" alt="Google">
+                </a>
+            </div>
+
+            <p class="sub-text">Or Sign Up Using</p>
+            <div class="signup-link">
+                <a href="#">Sign Up</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,213 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Page Background Setup with dynamic gradient layout mesh */
+body {
+    background: linear-gradient(135deg, #fbcfe8 0%, #f3e8ff 50%, #e0f2fe 100%);
+    overflow: hidden;
+}
+
+/* Div tag centering structural layout block */
+.page-center-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+}
+
+/* --- Decorative Background Shapes inspired by your slides --- */
+.bg-shape {
+    position: absolute;
+    border: 4px solid rgba(217, 70, 239, 0.15); /* Soft pink border highlight */
+    border-radius: 8px;
+    transform: rotate(45deg);
+    z-index: 1;
+}
+
+.shape-1 {
+    width: 120px;
+    height: 120px;
+    top: 20%;
+    left: 15%;
+    background-color: rgba(251, 207, 232, 0.2);
+}
+
+.shape-2 {
+    width: 180px;
+    height: 180px;
+    bottom: 15%;
+    left: 8%;
+    border-color: rgba(192, 132, 252, 0.2);
+}
+
+.shape-3 {
+    width: 100px;
+    height: 100px;
+    top: 10%;
+    right: 12%;
+    border-color: rgba(34, 211, 238, 0.2);
+}
+
+/* Main Form container block matching picture configurations */
+.login-card {
+    background: #ffffff;
+    width: 380px;
+    padding: 40px 30px;
+    border-radius: 12px;
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.05);
+    border: 4px solid #c084fc; /* Solid clean purple frame */
+    text-align: center;
+    position: relative;
+    z-index: 10; /* Ensures the card sits above the background shapes */
+}
+
+.login-card h2 {
+    font-weight: 700;
+    font-size: 28px;
+    color: #1f2937;
+    margin-bottom: 30px;
+}
+
+/* Form Group Field Rows */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    font-size: 13px;
+    color: #6b7280;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.input-wrapper {
+    position: relative;
+    border-bottom: 2px solid #e5e7eb;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 5px;
+    bottom: 12px;
+    color: #9ca3af;
+    font-size: 16px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 10px 10px 10px 30px;
+    font-size: 14px;
+    color: #374151;
+    background: transparent;
+}
+
+.forgot-pass {
+    text-align: right;
+    margin-bottom: 30px;
+}
+
+.forgot-pass a {
+    font-size: 12px;
+    color: #9ca3af;
+    text-decoration: none;
+}
+
+/* No-JS functional toggle switches styling */
+.hidden-trigger {
+    display: none;
+}
+
+.login-btn-wrapper {
+    display: block;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Submit Action Button styling variables */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(to right, #22d3ee, #3b82f6, #d946ef);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+    transition: background 0.3s ease;
+}
+
+.login-btn .success-text {
+    display: none;
+}
+
+.login-btn .default-text {
+    display: inline;
+}
+
+/* Intercept unchecked state checkbox trigger logic */
+.hidden-trigger:checked ~ .login-btn-wrapper .login-btn {
+    background: #22c55e;
+}
+
+.hidden-trigger:checked ~ .login-btn-wrapper .login-btn .default-text {
+    display: none;
+}
+
+.hidden-trigger:checked ~ .login-btn-wrapper .login-btn .success-text {
+    display: inline;
+}
+
+.sub-text {
+    font-size: 12px;
+    color: #9ca3af;
+    margin-bottom: 15px;
+}
+
+/* Circle Layout configurations for social links */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.social-icons a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    text-decoration: none;
+}
+
+.social-icons .facebook { background-color: #3b5998; }
+.social-icons .twitter { background-color: #1da1f2; }
+.social-icons .google { background-color: #ea4335; }
+
+.social-icons a img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+}
+
+.signup-link a {
+    font-size: 13px;
+    color: #1f2937;
+    text-decoration: none;
+    font-weight: 600;
+    text-transform: uppercase;
+}
